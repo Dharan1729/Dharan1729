@@ -53,4 +53,4 @@ I started with models that see, moved to models that retrieve, and now work on m
   <img src="assets/close-dawn.jpg" width="100%" alt="Putting agents into production? I’d like to talk. The same three boulders, at dawn or at night to match your GitHub theme.">
 </picture>
 
-[LinkedIn](https://www.linkedin.com/in/dharan-datta)
+[dharandatta.com](https://dharandatta.com) · [LinkedIn](https://www.linkedin.com/in/dharan-datta)
