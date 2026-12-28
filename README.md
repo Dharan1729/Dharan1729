@@ -15,7 +15,7 @@ The gate every agent request goes through: two verified identities, Cedar polici
 
 **[Kairos](https://github.com/Dharan1729/kairos)** · *He can only reach his own jars.*
 
-The wall is what a company knows. Kairos scopes it to the reader before it ranks anything, and makes the reader part of the cache key. [Nine attacks on the cache](https://github.com/Dharan1729/kairos/blob/main/docs/benchmarks.md), none got through. 87% recall in 200 tokens, on a simulated company.
+The wall is what a company knows. Kairos scopes it to the reader before it ranks anything, and makes the reader part of the cache key. [Nine attacks on the cache](https://github.com/Dharan1729/kairos/blob/main/docs/benchmarks.md), none got through. 87% recall in 200 tokens.
 
 <a href="https://github.com/Dharan1729/techne-ai-computation-cache"><picture><source media="(max-width: 600px)" srcset="assets/techne-small.jpg"><img src="assets/techne.jpg" width="100%" alt="Techne. A computation cache for LLMs."></picture></a>
 
@@ -33,7 +33,7 @@ In the dry season, both look alike from orbit. ARVO watches 571 lakes with optic
 
 **VoiceOps** · *An ear for the first wrong word.*
 
-Every step succeeded, and the booking is still wrong. VoiceOps traces one field of an AI phone call through five stages, from speech to stored record, and finds the first point where it diverges. Built with a team, private code.
+Voice agents went from talking to doing. VoiceOps checks the doing: it tests an agent before launch, follows every call from the caller’s voice to the saved record, and turns each mistake into a test the next version has to pass. [Watch the film](https://dharandatta.com/work/voiceops/#film). Private code.
 
 ## From perception to permission
 
